@@ -1,0 +1,10 @@
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\bin\Debug\SimuladorVehicular.exe.config
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\bin\Debug\SimuladorVehicular.exe
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\bin\Debug\SimuladorVehicular.pdb
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.csproj.AssemblyReference.cache
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.FrmHome.resources
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.Properties.Resources.resources
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.csproj.GenerateResource.cache
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.csproj.CoreCompileInputs.cache
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.exe
+C:\Users\Jorge\Desktop\SimuladorVehicular (2)\SimuladorVehicular\SimuladorVehicular\obj\Debug\SimuladorVehicular.pdb
